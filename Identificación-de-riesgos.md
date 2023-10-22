@@ -46,7 +46,7 @@ Este servicio permite registrar un nuevo usuario
     {
       "mensaje": "Las contraseñas deben ser iguales"
     }
-    ```
+```
 
 ```json
     {
@@ -58,15 +58,15 @@ Este servicio permite registrar un nuevo usuario
     {
       "mensaje": "El email ya se encuentra en uso"
     }
-    ```
+```
 
 ```json
     {
       "mensaje": "Formato de email incorrecto"
     }
-    ```
+```
 ```json
     {
       "mensaje": "El nombre de usuario ya se encuentra en uso"
     }
-    ```
+```

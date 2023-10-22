@@ -1,6 +1,6 @@
-### Documentación servicios aplicación conversor
+# Documentación servicios aplicación conversor
 
-# Registrar usuario
+## Registrar usuario
 
 **URL**
 - **Endpoint:** `/api/auth/signup`

@@ -120,7 +120,7 @@ Este servicio permite loguear un nuevo usuario
     }
 ```
 
-## Loguear usuario
+## Convertir archivo
 
 **URL**
 - **Endpoint:** `/api/tasks`
@@ -185,4 +185,133 @@ Este servicio permite enviar a procesar un archivo para su conversion
     {
       "mensaje": "la extension del archivo ingresado y la extensión a compartir no deben ser las mismas"
     }
+```
+
+## Obtener estado conversión por id
+
+**URL**
+- **Endpoint:** `/api/tasks/<int:id>`
+- **Método:** `GET`
+- **Requiere autenticación:** Si (JWT)
+
+## Descripción
+Este servicio permite obtener el estado de proceso de conversion de un archivo y sus urls para descarga, por favor las urls retornadas en este servicio ejecutarlas en el navegador
+
+## Parámetros de Solicitud
+ No aplica
+
+## Ejemplo de request
+ No aplica
+
+## Respuesta
+
+- **Código de Estado 200:** La solicitud se ha completado con éxito
+- Ejemplo de respuesta exitosa:
+```json
+{
+    "tarea": {
+        "estado": "convertido",
+        "extension_nueva": "avi",
+        "extension_original": "webm",
+        "fecha_carga": "2023-10-22T00:13:52.393957",
+        "fecha_procesamiento": "2023-10-22T00:15:06.432923",
+        "id": "2",
+        "nombre_archivo": "2_video_webm.webm",
+        "nuevo_archivo": "2_converted.avi",
+        "usuario_id": 2
+    },
+    "url archivo original": "http://localhost:5000/api/files/original/2_video_webm.webm",
+    "url_archivo_convertido": "http://localhost:5000/api/files/convertido/2_converted.avi"
+}
+```
+
+- **Código de Estado 400:** La solicitud ha fallado, generalmente debido a una autenticación incorrecta o falta de información.
+   
+```json
+    {
+      "mensaje": "Archivo no encontrado"
+    }
+```
+
+## Obtener tareas asociadas al usuario
+
+**URL**
+- **Endpoint:** `/api/tasks`
+- **Método:** `GET`
+- **Requiere autenticación:** Si (JWT)
+
+## Descripción
+Este servicio permite obtener todos los procesos asociados a un usuario
+## Parámetros de Solicitud
+
+- `max` (numerico, opcional): numero de tareas que quiero ver, por defecto va null.
+- `order` (numerico, obligatorio): manera de ordenar los registros, o ascendete, 1 descendente, por defecto va null.
+
+## Ejemplo de request
+```json
+{
+    "max": null,
+    "order": null
+}
+```
+
+## Respuesta
+
+- **Código de Estado 200:** La solicitud se ha completado con éxito
+- Ejemplo de respuesta exitosa:
+```json
+{
+    "tareas": [{
+        "estado": "convertido",
+        "extension_nueva": "avi",
+        "extension_original": "webm",
+        "fecha_carga": "2023-10-22T00:13:52.393957",
+        "fecha_procesamiento": "2023-10-22T00:15:06.432923",
+        "id": "2",
+        "nombre_archivo": "2_video_webm.webm",
+        "nuevo_archivo": "2_converted.avi",
+        "usuario_id": 2
+    }]
+}
+```
+
+
+## Eliminar tareas y archivos asociadas al usuario
+
+**URL**
+- **Endpoint:** `/api/tasks/<int:id>`
+- **Método:** `DELETE`
+- **Requiere autenticación:** Si (JWT)
+
+## Descripción
+Este servicio permite eliminar una tarea junto con sus archivos, tanto el original como el procesado, esto debe ocurrir solo en caso de que el estado le tarea sea procesado
+
+## Parámetros de Solicitud
+
+No aplica
+
+## Ejemplo de request
+
+No aplica
+
+## Respuesta
+
+- **Código de Estado 200:** La solicitud se ha completado con éxito
+- Ejemplo de respuesta exitosa:
+```json
+{
+    "mensaje": "Tarea con el id {id} eliminada con exito"
+}
+```
+
+```json
+{
+    "mensaje": "La tarea con id {id} se encuentra en estado {estado.estado}, debe esperar a que termine de procesar"
+}
+```
+- **Código de Estado 401:** La solicitud ha fallado, generalmente debido a una autenticación incorrecta o falta de información.
+```json
+{
+    "mensaje": "Tarea no encontrada con id {id}"
+}
 ```

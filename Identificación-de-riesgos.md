@@ -70,3 +70,53 @@ Este servicio permite registrar un nuevo usuario
       "mensaje": "El nombre de usuario ya se encuentra en uso"
     }
 ```
+
+
+## Loguear usuario
+
+**URL**
+- **Endpoint:** `/api/auth/login`
+- **Método:** `POST`
+- **Requiere autenticación:** No (JWT)
+
+## Descripción
+Este servicio permite registrar un nuevo usuario
+
+## Parámetros de Solicitud
+
+- `username` (cadena, obligatorio): Usuario.
+- `password` (cadena, obligatorio): Contraseña del usuario.
+
+## Ejemplo de request
+ ```json
+{
+    "username": "kevin-2",
+    "password": "Pride1@soil"
+}
+ ```
+
+## Respuesta
+
+- **Código de Estado 200:** La solicitud se ha completado con éxito
+- Ejemplo de respuesta exitosa:
+```json
+ {
+    "__token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTY5NzkzNTU1MSwianRpIjoiMjIwNDFiOTctYjFlMS00ZjA3LWEzODgtMzU4YTFkYTIwOTZhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MiwibmJmIjoxNjk3OTM1NTUxLCJleHAiOjE2OTg3OTk1NTF9.gqu4_RT4YN_w29mr3bWuKLLXxF3rjmILsOBXyALrCHU",
+    "id": 2,
+    "mensaje": "Inicio de sesión exitoso"
+}
+```
+
+- **Código de Estado 400:** La solicitud ha fallado, generalmente debido a una autenticación incorrecta o falta de información.
+   
+```json
+    {
+      "mensaje": "Usuario y contraseña son obligatorios"
+    }
+```
+
+```json
+    {
+      "mensaje": "Credenciales incorrectas"
+    }
+```

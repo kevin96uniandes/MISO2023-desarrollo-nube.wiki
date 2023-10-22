@@ -80,7 +80,7 @@ Este servicio permite registrar un nuevo usuario
 - **Requiere autenticación:** No (JWT)
 
 ## Descripción
-Este servicio permite registrar un nuevo usuario
+Este servicio permite loguear un nuevo usuario
 
 ## Parámetros de Solicitud
 
@@ -94,7 +94,6 @@ Este servicio permite registrar un nuevo usuario
     "password": "Pride1@soil"
 }
  ```
-
 ## Respuesta
 
 - **Código de Estado 200:** La solicitud se ha completado con éxito
@@ -118,5 +117,72 @@ Este servicio permite registrar un nuevo usuario
 ```json
     {
       "mensaje": "Credenciales incorrectas"
+    }
+```
+
+## Loguear usuario
+
+**URL**
+- **Endpoint:** `/api/tasks`
+- **Método:** `POST`
+- **Requiere autenticación:** Si (JWT)
+
+## Descripción
+Este servicio permite enviar a procesar un archivo para su conversion
+
+## Parámetros de Solicitud
+
+- `fileName` (archivo, obligatorio): Archivo que se va a enviar a compartir.
+- `newFormat` (cadena, obligatorio): extensión a convertr (solo esta contempladas mp4, webm, avi).
+
+## Ejemplo de request
+ ```form-data-multipart
+{
+    "fileName": "video_avi.avi",
+    "password": "mp4"
+}
+ ```
+
+## Respuesta
+
+- **Código de Estado 200:** La solicitud se ha completado con éxito
+- Ejemplo de respuesta exitosa:
+```json
+{
+    "estado": "Ingresado",
+    "extension_nueva": "mp4",
+    "extension_original": "avi",
+    "fecha_carga": "2023-10-22T00:30:11.930434",
+    "fecha_procesamiento": null,
+    "id": "7",
+    "nombre_archivo": "7_video_avi.avi",
+    "nuevo_archivo": "pending",
+    "usuario_id": 2
+}
+```
+
+- **Código de Estado 400:** La solicitud ha fallado, generalmente debido a una autenticación incorrecta o falta de información.
+   
+```json
+    {
+      "mensaje": "Debe enviar un archivo en el campo fileName"
+    }
+```
+
+```json
+    {
+      "mensaje": "el archivo adjunto no es valido, recuerda que debe ser mp4, webm o avi"
+    }
+```
+
+```json
+    {
+      "mensaje": "la extensión ingresada para convertir no es valida, recuerda que debe ser mp4, webm o avi"
+    }
+```
+
+```json
+    {
+      "mensaje": "la extension del archivo ingresado y la extensión a compartir no deben ser las mismas"
     }
 ```

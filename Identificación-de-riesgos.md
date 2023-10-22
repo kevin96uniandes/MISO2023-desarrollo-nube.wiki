@@ -52,7 +52,7 @@ Este servicio permite registrar un nuevo usuario
     {
       "mensaje": "La contraseña debe tener mínimo 8 caracteres, al menos una mayúscula, al menos una minúscula y símbolos (!@#$%^&*)"
     }
-    ```
+```
 
 ```json
     {

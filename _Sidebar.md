@@ -2,3 +2,4 @@
 * [Documento de arquitectura de la aplicación](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EXzkimS6m2pPt-th3P9k-_wB4R2MO-3z7cP6sB_MeNoTVQ?e=g35z1B)
 * [Documento plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EdLQFZNLHyRCruXSsTggN0MB9xfTcc-40f7VBOJSeTb3CQ?e=w41m4u)
 * [Documentación servicios de la aplicación](Documentacion-servicios)
+* [Video explicacion proyecto](https://uniandes-my.sharepoint.com/:v:/g/personal/k_maldonadod_uniandes_edu_co/EczN0dc1fM5Cm0sZUIVdANQBa61kSEI64TJbkEDvdl9CfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=ZwfR8h)

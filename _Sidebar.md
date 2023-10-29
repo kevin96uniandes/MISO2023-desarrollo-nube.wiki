@@ -6,5 +6,5 @@
 
 ### Entrega semana 2
 * [Documento de arquitectura de la aplicación](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EeJ8GjaQHzJIm4fhAOECoioBtKCc9J-aj0-o9dniZonPCw?e=va7Hi9)
-* [Documento plan de pruebas]()
+* [Documento plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EYQrmZjFdEtFnjXrOBc3q3QBbbU23II3Rk0JGcLqtFgocw?e=Dlv3VV)
 * [Video explicación proyecto]()

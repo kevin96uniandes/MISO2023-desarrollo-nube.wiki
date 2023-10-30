@@ -5,6 +5,6 @@
 * [Video explicacion proyecto](https://uniandes-my.sharepoint.com/:v:/g/personal/k_maldonadod_uniandes_edu_co/EczN0dc1fM5Cm0sZUIVdANQBa61kSEI64TJbkEDvdl9CfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=ZwfR8h)
 
 ### Entrega semana 2
-* [Documento de arquitectura de la aplicación](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EeJ8GjaQHzJIm4fhAOECoioBtKCc9J-aj0-o9dniZonPCw?e=va7Hi9)
+* [Documento de arquitectura de la aplicación](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EeJ8GjaQHzJIm4fhAOECoioBtKCc9J-aj0-o9dniZonPCw?e=GjDjZL)
 * [Documento plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EYQrmZjFdEtFnjXrOBc3q3QBbbU23II3Rk0JGcLqtFgocw?e=1hfH6O)
 * [Video explicación proyecto](https://uniandes-my.sharepoint.com/:v:/g/personal/k_maldonadod_uniandes_edu_co/EV0A4ifdgcJKucaJQosysRYBwRyg6JDCYk54XD_Cfd8CuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=GgbotX)
